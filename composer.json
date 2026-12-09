@@ -8,13 +8,14 @@
         }
     ],
     "require": {
+        "ext-mbstring": "*",
         "psr/container": "^2.0",
         "psr/http-message": "^2.0",
         "psr/event-dispatcher": "^1.0",
-        "laminas/laminas-filter": "^3.1",
-        "laminas/laminas-validator": "^3.5",
-        "laminas/laminas-diactoros": "^3.7",
-        "laminas/laminas-httphandlerrunner": "^2.13"
+        "laminas/laminas-filter": "^3.6",
+        "laminas/laminas-validator": "^3.22",
+        "laminas/laminas-diactoros": "^3.11",
+        "laminas/laminas-httphandlerrunner": "^2.16"
     },
     "require-dev": {
         "phpunit/phpunit": "^11.5",

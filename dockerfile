@@ -1,7 +1,7 @@
-FROM php:8.4.8-cli-bookworm
+FROM php:8.6.0-cli-trixie
 
 ARG XDEBUG=3.4.3
-ARG COMPOSER_VERSION=2.8.6
+ARG COMPOSER_VERSION=2.11.4
 
 RUN apt-get update; \
     apt-get upgrade; \
@@ -20,9 +20,10 @@ xdebug.idekey=myKey\n\
 xdebug.remote_handler=dbgp" >> /usr/local/etc/php/conf.d/docker-php-ext-xdebug.ini;
 
 RUN apt-get -y update; \
-    apt-get install -y libicu-dev; \
+    apt-get install -y libicu-dev libonig-dev; \
     docker-php-ext-configure intl; \
-    docker-php-ext-install intl
+    docker-php-ext-install intl; \
+    docker-php-ext-install mbstring;
 
 WORKDIR /var/app
 

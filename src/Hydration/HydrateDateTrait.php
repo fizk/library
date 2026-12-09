@@ -1,12 +1,12 @@
 <?php
 
-namespace Lib\Hydration;
+namespace Library\Hydration;
 
 use DateTime;
 
 trait HydrateDateTrait
 {
-    private function hydrateDate($date)
+    private function hydrateDate(mixed $date)
     {
         if (is_null($date)) {
             return null;
